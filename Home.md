@@ -4,3 +4,4 @@ The canadensys-harvester basically allows to import a Darwin Core archive in a d
 
 Additional information:
 * [Assumptions](https://github.com/Canadensys/canadensys-harvester/wiki/Assumptions)
+* [Setup](https://github.com/Canadensys/canadensys-harvester/wiki/Setup)
