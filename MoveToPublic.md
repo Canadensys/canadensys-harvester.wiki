@@ -8,3 +8,4 @@ Once we have the entire DwcA file loader into the buffer schema, we can move it 
 * Delete previous records for the resource
 * Move all the records of the resource
 * Compute the unique values
+* Record import event
