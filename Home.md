@@ -1,1 +1,3 @@
-Welcome to the canadensys-harvester wiki!
+## Description
+
+The canadensys-harvester basically allows to import a Darwin Core archive in a database. All the records are process but the raw version is always kept. The design was inspired by the [SpringBatch](http://projects.spring.io/spring-batch/) project.
