@@ -1,14 +1,16 @@
-Checkout and build local dependencies:
+## local dependencies
 
 canadensys-data-access
 ```bash
-git@github.com:Canadensys/canadensys-data-access.git
+git clone git@github.com:Canadensys/canadensys-data-access.git
 cd canadensys-data-access
 mvn install
 ```
 narwhal-processor
 ```bash
-git@github.com:Canadensys/canadensys-harvester.git
+git clone git@github.com:Canadensys/canadensys-harvester.git
+cd narwhal-processor
+mvn install
 ```
 
 Checkout the code:
