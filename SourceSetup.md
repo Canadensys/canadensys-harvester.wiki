@@ -24,3 +24,8 @@ Create an Eclipse project:
 ```bash
 mvn eclipse:eclipse
 ```
+
+Build jar:
+```bash
+mvn package
+```
