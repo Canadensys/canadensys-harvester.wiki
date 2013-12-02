@@ -7,4 +7,4 @@ To run the canadensys-harvester in a distributed setup an [ActiveMQ](http://acti
 You can start a canadensys-harvester node on any computer where Java (>1.6) is installed. The computer must have access to the ActiveMQ broker and the targeted database. You can start a node with the following command: `java -jar canadensys-harvester -node -brokerip 127.0.0.1`
 
 ## Initiator
-The initiator is used to launch a job. The current implementation is controlled by a GUI (Java Swing). You should not use more than one initiator because processing will result a problematic task (ComputeUniqueValueTask). You can start the initiator with the following command: `java -jar canadensys-harvester`
+The initiator is used to launch jobs and the current implementation is controlled by a GUI (Java Swing). You can start the initiator with the following command: `java -jar canadensys-harvester`
