@@ -17,5 +17,10 @@ mvn install
 ## The project
 Checkout the code:
 ```bash
-git clone git@github.com:Canadensys/canadensys-harvester.git`
+git clone git@github.com:Canadensys/canadensys-harvester.git
+```
+
+Create an Eclipse project:
+```bash
+mvn eclipse:eclipse
 ```
