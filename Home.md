@@ -4,6 +4,6 @@ The canadensys-harvester permits import of a Darwin Core Archive (DwC-A) into a 
 
 Additional information:
 * [Concepts](https://github.com/Canadensys/canadensys-harvester/wiki/Concepts)
-* [Assumptions](https://github.com/Canadensys/canadensys-harvester/wiki/Assumptions)
 * [Source Setup](https://github.com/Canadensys/canadensys-harvester/wiki/SourceSetup)
 * [Setup](https://github.com/Canadensys/canadensys-harvester/wiki/Setup)
+* [Harvester Jobs](https://github.com/Canadensys/canadensys-harvester/wiki/HarvesterJobs)
