@@ -41,7 +41,7 @@ public class ImportDwcFromMyDBJob extends AbstractProcessingJob{
 
 3) Adjust the dependency
 
-Changed the object created when a class ask for a `dwcItemReader`.
+Changed the class `ProcessingConfig` so the object created when a class ask for a `dwcItemReader`.
 ```java
 	@Bean
 	public ItemReaderIF<OccurrenceRawModel> dwcItemReader(){
