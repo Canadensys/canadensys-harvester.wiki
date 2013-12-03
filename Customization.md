@@ -49,3 +49,4 @@ Changed the class `ProcessingConfig` so the object created when a class ask for 
 	}
 ```
 
+This is a simplified version to demonstrate the ability to customize the harvester. You should create your own configuration class if you want to customize the harvester. This would ensure easier management with project updates.
