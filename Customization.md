@@ -3,7 +3,8 @@ The Harvester is using Spring [Dependency Injection](http://docs.spring.io/sprin
 By implementing the proper interface, you can easily change a component of a specific step or even create you own step that could be used in the current architecture.
 
 
-Example:
+**Example:**
+
 Read Darwin Core data from another database (instead of an archive).
 
 1) Create a new Reader
