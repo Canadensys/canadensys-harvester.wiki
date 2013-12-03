@@ -4,4 +4,20 @@ By implementing the proper interface, you can easily change a component of a spe
 
 
 Example:
-Read my Darwin Core data from another database (instead of an archive)
+Read Darwin Core data from another database (instead of an archive).
+
+1) Create a new Reader
+```java
+public class MyDarwinCoreItemReader implements ItemReaderIF<OccurrenceRawModel>
+private ItemMapperIF<OccurrenceRawModel> mapper = new OccurrenceMapper();
+...
+@Override
+public OccurrenceRawModel read(){
+	//your code 	
+	return mapper.mapElement(properties);
+}
+```
+
+2) Create a new Job
+
+
