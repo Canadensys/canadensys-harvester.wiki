@@ -8,7 +8,8 @@ Read Darwin Core data from another database (instead of an archive).
 
 1) Create a new Reader
 ```java
-public class MyDarwinCoreItemReader implements ItemReaderIF<OccurrenceRawModel>
+public class MyDarwinCoreItemReader implements ItemReaderIF<OccurrenceRawModel>{
+//use the current OccurrenceMapper if you are using DarwinCore terms as columns name, otherwise simply create a new mapper to match your columns. 
 private ItemMapperIF<OccurrenceRawModel> mapper = new OccurrenceMapper();
 ...
 @Override
@@ -16,8 +17,32 @@ public OccurrenceRawModel read(){
 	//your code 	
 	return mapper.mapElement(properties);
 }
+...
+}
 ```
 
 2) Create a new Job
+Create a job similar to ImportDwcaJob but we do not want to use Darwin Core Archive related tasks.
+```java
+public class ImportDwcFromMyDBJob extends AbstractProcessingJob{
+	@Autowired
+	private ItemTaskIF cleanBufferTableTask;
+	
+	@Autowired
+	private ProcessingStepIF streamDwcContentStep;
+	
+	@Autowired
+	private ItemTaskIF checkProcessingCompletenessTask;
+...
+}
+```
 
+3) Adjust the dependency
+Changed the object created when someone ask for a `dwcItemReader`.
+```java
+	@Bean
+	public ItemReaderIF<OccurrenceRawModel> dwcItemReader(){
+		return new MyDarwinCoreItemReader();
+	}
+```
 
