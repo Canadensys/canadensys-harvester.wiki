@@ -22,6 +22,7 @@ public OccurrenceRawModel read(){
 ```
 
 2) Create a new Job
+
 Create a job similar to ImportDwcaJob but we do not want to use Darwin Core Archive related tasks.
 ```java
 public class ImportDwcFromMyDBJob extends AbstractProcessingJob{
@@ -38,6 +39,7 @@ public class ImportDwcFromMyDBJob extends AbstractProcessingJob{
 ```
 
 3) Adjust the dependency
+
 Changed the object created when someone ask for a `dwcItemReader`.
 ```java
 	@Bean
