@@ -6,9 +6,7 @@ Database scripts are available int the [canadensys-data-access](https://github.c
 **Occurrence tables**
 Occurrence tables are organized into 2 schema: the 'public' schema and the 'buffer' schema. The 'public' schema contains all the data that are publicly visible. The 'buffer' schema contains the working data where we insert the data before we process them and validate them. In case of failure, only the 'buffer' schema will be affected leaving the 'public' schema in a consistent state.
 
-**Management tables**
-
-To manage the different resources, the harvester default implementation uses 2 tables. The `resource_management` table contains the known resources. This table ensure uniqueness of the `sourcefileid` field, which is used as unique key for resources. The `import_log` table is used for informative purpose but could eventually be used with the IPT RSS feed to trigger a harvest.
+**Management tables** To manage the different resources, the harvester default implementation uses 2 tables. The `resource_management` table contains the known resources. This table ensure uniqueness of the `sourcefileid` field, which is used as unique key for resources. The `import_log` table is used for informative purpose but could eventually be used with the IPT RSS feed to trigger a harvest.
 
 # Distributed Setup
 ## ActiveMQ
