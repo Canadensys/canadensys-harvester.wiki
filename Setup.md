@@ -1,11 +1,8 @@
 # Database Setup
 Postgresql 9.1 database with PostGIS 2.0
-
+Database scripts are available [here](https://github.com/Canadensys/canadensys-data-access/tree/master/src/main/resources/script/occurrence)
 **Occurrence tables**
 
-https://github.com/Canadensys/canadensys-data-access/blob/master/script/occurrence/occurrence_database_create_tables.sql
-
-**Geospatial columns**
 
 **Management tables**
 
