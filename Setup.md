@@ -1,7 +1,7 @@
 # Database Setup
 Postgresql 9.1 database with PostGIS 2.0
 
-Occurrence tables:
+**Occurrence tables**
 
 https://github.com/Canadensys/canadensys-data-access/blob/master/script/occurrence/occurrence_database_create_tables.sql
 
