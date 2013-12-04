@@ -1,8 +1,9 @@
 # Database Setup
 Postgresql 9.1 database with PostGIS 2.0
-Database scripts are available [here](https://github.com/Canadensys/canadensys-data-access/tree/master/src/main/resources/script/occurrence)
-**Occurrence tables**
+Database scripts are available int the [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access/tree/master/src/main/resources/script/occurrence) project.
 
+**Occurrence tables**
+Occurrence tables are organized into 2 schema: the 'public' schema and the 'buffer' schema. The 'public' schema contains all the data that are publicly visible. The 'buffer' schema contains the working data where we insert the data before we process them and validate them. In case of failure, only the 'buffer' schema will be affected leaving the 'public' schema in a consistent state.
 
 **Management tables**
 
