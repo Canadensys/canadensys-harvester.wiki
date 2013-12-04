@@ -1,5 +1,6 @@
 # Database Setup
-Postgresql 9.1 database with PostGIS 2.0
+The Harvester is using a [Postgresql](http://www.postgresql.org/) 9 database with [PostGIS](http://postgis.net/) 2.0.
+
 Database scripts are available int the [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access/tree/master/src/main/resources/script/occurrence) project.
 
 **Occurrence tables**
