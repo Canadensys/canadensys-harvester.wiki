@@ -1,4 +1,10 @@
+# Database Setup
+Postgresql database
+Occurrence tables:
+https://github.com/Canadensys/canadensys-data-access/blob/master/script/occurrence/occurrence_database_create_tables.sql
+
 # Distributed Setup
+Management tables
 ## ActiveMQ
 To run the canadensys-harvester in a distributed setup an [ActiveMQ](http://activemq.apache.org/) broker is required. You would also need to start ActiveMQ `activemq start`. If you need to access and manage the ActiveMQ queue, you can connect to it through a browser on the host machine at `http://localhost:8161/admin/queues.jsp`.
 
