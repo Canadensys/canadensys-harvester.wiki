@@ -1,6 +1,8 @@
 #Canadensys Harvester concepts
 
 ##Job
+Should extend `AbstractProcessingJob`
+
 A job is a collection of step and task. It is responsible to initiate the whole process.
 
 ##Step
