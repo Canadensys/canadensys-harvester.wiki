@@ -5,9 +5,9 @@ Postgresql 9.1 database with PostGIS 2.0
 
 https://github.com/Canadensys/canadensys-data-access/blob/master/script/occurrence/occurrence_database_create_tables.sql
 
-Geospatial columns:
+**Geospatial columns**
 
-Management tables:
+**Management tables**
 
 To manage the different resources, the harvester default implementation uses 2 tables. The `resource_management` table contains the known resources. This table ensure uniqueness of the `sourcefileid` field, which is used as unique key for resources. The `import_log` table is used for informative purpose but could eventually be used with the IPT RSS feed to trigger a harvest.
 
