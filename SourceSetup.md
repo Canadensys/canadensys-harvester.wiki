@@ -29,3 +29,4 @@ Build jar:
 ```bash
 mvn package
 ```
+To run the application on another machine, you will need the jar file, the `lib` and the `config` folder.
