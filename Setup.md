@@ -4,7 +4,7 @@ The Harvester uses a [Postgresql](http://www.postgresql.org/) 9 database with [P
 Database scripts are available in the [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access/tree/master/src/main/resources/script/occurrence) project.
 
 **Occurrence tables**
-Occurrence tables are organized into 2 schema: the 'public' schema and the 'buffer' schema. The 'public' schema contains all publicly visible data. The 'buffer' schema contains working data in preparation for processing and validation. In case of processing or validation failures, only the 'buffer' schema will be affected leaving the 'public' schema untouched.
+Occurrence tables are organized into 2 schema: the 'public' schema and the 'buffer' schema. The 'public' schema contains all publicly visible data. Tables in the 'buffer' schema are used while preparing, processing and validating data; their contents are migrated to tables in the 'public' schema at the completion of a successful routine. In case of processing or validation failures, only the 'buffer' schema will be affected leaving the 'public' schema untouched.
 
 **Management tables** To manage the different resources, the harvester's default implementation uses 2 tables. The `resource_management` table contains known resources. This table ensures uniqueness of the `sourcefileid` field, which is used as a unique key. The `import_log` table is used for information purposes but could eventually be used with the IPT RSS feed to trigger harvest events.
 Management table creation [script](https://raw.github.com/Canadensys/canadensys-harvester/master/script/create_management_tables.sql).
