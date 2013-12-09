@@ -7,3 +7,6 @@ Additional information:
 * [Source Setup](https://github.com/Canadensys/canadensys-harvester/wiki/SourceSetup)
 * [Setup](https://github.com/Canadensys/canadensys-harvester/wiki/Setup)
 * [Harvester Jobs](https://github.com/Canadensys/canadensys-harvester/wiki/HarvesterJobs)
+
+Developers:
+* [Customization](https://github.com/Canadensys/canadensys-harvester/wiki/Customization)
