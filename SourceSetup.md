@@ -33,9 +33,9 @@ Build the application jars:
 mvn clean package
 ```
 The resulting jar(s) will be inside the `canadensys-harvester-ui/target` folder.
+To run the application on another machine, you will need the jar file, the `lib` and the `config` folder.
 
-Build canadensys-harvester-lib jar only:
+Alternatively, you might want to only build the canadensys-harvester-lib to include it in your project:
 ```bash
 mvn --projects canadensys-harvester-lib clean package
 ```
-To run the application on another machine, you will need the jar file, the `lib` and the `config` folder.
