@@ -28,8 +28,14 @@ Create an Eclipse project:
 mvn eclipse:eclipse
 ```
 
-Build jar:
+Build the application jars:
 ```bash
-mvn package
+mvn clean package
+```
+The resulting jar(s) will be inside the `canadensys-harvester-ui/target` folder.
+
+Build canadensys-harvester-lib jar only:
+```bash
+mvn --projects canadensys-harvester-lib clean package
 ```
 To run the application on another machine, you will need the jar file, the `lib` and the `config` folder.
