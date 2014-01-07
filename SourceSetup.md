@@ -19,6 +19,9 @@ Checkout the code:
 ```bash
 git clone git@github.com:Canadensys/canadensys-harvester.git
 ```
+The Canadensys Harvester is split into 2 modules:
+ * canadensys-harvester-lib
+ * canadensys-harvester-ui
 
 Create an Eclipse project:
 ```bash
