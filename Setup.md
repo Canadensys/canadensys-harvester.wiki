@@ -15,6 +15,9 @@ Management table creation [script](https://raw.github.com/Canadensys/canadensys-
 # Configuration file
 The configuration file is reside inside the `config` folder of the `canadensys-harvester-ui` module. The file must be named `harvester-config.properties`. You may want to simply copy and adjust `harvester-config.properties.example` file.
 
+# Enable logging
+An example is available in `src/main/resources` folder. The file must be named `log4j.xml` and you main want to change the location of the log file.
+
 # Distributed Setup
 ## ActiveMQ
 An [ActiveMQ](http://activemq.apache.org/) broker is required to run the canadensys-harvester in a distributed setup. You also need to start ActiveMQ `activemq start`. If you need to access and manage the ActiveMQ queue, you can connect to it through a browser on the host machine at `http://localhost:8161/admin/queues.jsp`.
