@@ -16,7 +16,7 @@ Management table creation [script](https://raw.github.com/Canadensys/canadensys-
 The configuration file is reside inside the `config` folder of the `canadensys-harvester-ui` module. The file must be named `harvester-config.properties`. You may want to simply copy and adjust `harvester-config.properties.example` file.
 
 # Enable logging
-An example is available in `src/main/resources` folder. The file must be named `log4j.xml` and you main want to change the location of the log file.
+An example is available in the `src/main/resources` folder. The file must be named `log4j.xml` and you may want to change the location of the generated log file.
 
 # Distributed Setup
 ## ActiveMQ
