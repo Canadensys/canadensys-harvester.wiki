@@ -1,4 +1,4 @@
-## Why replacing all records of a resource?
-When updating a resource, the Haverster will replace all the records. Why not only replacing those who actually changed?
-The main reason is the absence of community accepted global unique identifier for records. Relying on identifier local to a resource is a risky business. We might have duplicates or an update of the identifier itself leading to erroneous data.
-Another simple reason is that, in most of the case, it's more expensive to discover which data changed than replacing all the records of the resource.
+## Why replace all records of a resource?
+When updating a resource, the Haverster will dump and replace all records. Why not just replace records that have changed?
+The main reason is that our community does not produce globally unique identifiers for records. As a result, relying on identifiers local to a resource is risky; there may be duplicates or identifiers themselves may have been updated, leading to erroneous data.
+Another reason for not updating records is that, in most cases, it's more computationally expensive to discover which data have changed from one harvest to the next than it is to simply dump and replace all its records.
