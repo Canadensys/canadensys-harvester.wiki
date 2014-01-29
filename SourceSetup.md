@@ -28,7 +28,7 @@ Create an Eclipse project:
 mvn eclipse:eclipse
 ```
 
-Build the application jars:
+## Build the application
 ```bash
 mvn clean package
 ```
