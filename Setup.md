@@ -27,4 +27,4 @@ An [ActiveMQ](http://activemq.apache.org/) broker is required to run the canaden
 You can start a canadensys-harvester node on any computer where Java (>1.6) is installed. The computer must have access to the ActiveMQ broker and the targeted database. You can start a node (previously [built](https://github.com/Canadensys/canadensys-harvester/wiki/SourceSetup#wiki-build-the-application)) with the following command: `java -jar canadensys-harvester-ui-0.2.jar -node -brokerip 127.0.0.1`. 
 
 ## User Interface
-The user interface is required to start jobs. You can start the UI with the following command: `java -jar canadensys-harvester-ui-0.2.jar`
+The user interface is required to start jobs. You can start the UI (previously [built](https://github.com/Canadensys/canadensys-harvester/wiki/SourceSetup#wiki-build-the-application)) with the following command: `java -jar canadensys-harvester-ui-0.2.jar`
