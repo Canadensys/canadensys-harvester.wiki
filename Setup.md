@@ -13,7 +13,7 @@ To manage the different resources, the harvester's default implementation uses 2
 Management table creation [script](https://raw.github.com/Canadensys/canadensys-harvester/master/script/create_management_tables.sql).
 
 # Configuration file
-The configuration file is reside inside the `config` folder of the `canadensys-harvester-ui` module. The file must be named `harvester-config.properties`. You may want to simply copy and adjust `harvester-config.properties.example` file.
+The configuration file reside inside the `config` folder of the `canadensys-harvester-ui` module. The file must be named `harvester-config.properties`. You may want to simply copy and adjust `harvester-config.properties.example` file.
 
 # Enable logging
 An example is available in the `src/main/resources` folder. The file must be named `log4j.xml` and you may want to change the location of the generated log file.
@@ -22,9 +22,8 @@ An example is available in the `src/main/resources` folder. The file must be nam
 ## ActiveMQ
 An [ActiveMQ](http://activemq.apache.org/) broker is required to run the canadensys-harvester in a distributed setup. You also need to start ActiveMQ `activemq start`. If you need to access and manage the ActiveMQ queue, you can connect to it through a browser on the host machine at `http://localhost:8161/admin/queues.jsp`.
 
-
 ## Nodes
-You can start a canadensys-harvester node on any computer where Java (>1.6) is installed. The computer must have access to the ActiveMQ broker and the targeted database. You can start a node with the following command: `java -jar canadensys-harvester -node -brokerip 127.0.0.1`
+You can start a canadensys-harvester node on any computer where Java (>1.6) is installed. The computer must have access to the ActiveMQ broker and the targeted database. You can start a node with the following command: `java -jar canadensys-harvester-ui-0.2.jar -node -brokerip 127.0.0.1`. 
 
-## Initiator
-The initiator is used to launch jobs via a Java Swing GUI. You can start the initiator with the following command: `java -jar canadensys-harvester`
+## User Interface
+The user interface is required to start jobs. You can start the UI with the following command: `java -jar canadensys-harvester-ui-0.2.jar`
