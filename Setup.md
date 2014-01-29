@@ -1,3 +1,4 @@
+This page assume you already read [SourceSetup](https://github.com/Canadensys/canadensys-harvester/wiki/SourceSetup) page.
 # Database Setup
 The Harvester uses a [Postgresql](http://www.postgresql.org/) 9 database with [PostGIS](http://postgis.net/) 2.0.
 
