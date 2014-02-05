@@ -4,7 +4,7 @@ How to handle a specific DarwinCore extension with the Harvester.
 You will need to create your own data model to hold the data of the DarwinCore extension. This model should be ready to be used with Hibernate and your database schema should be modified in accordance of the model.
 
 ## Mapper
-When a line is read in the extension the Harvester needs to know how to map it to your model. This should be defined in a implementation of ItemMapperIF<YourDataModel>.
+When a line is read in the extension the Harvester needs to know how to map it to your model. This should be defined in a implementation of ItemMapperIF<YourDataModel> or by using an instance of DefaultBeanMapper(not available yet).
 
 ## GenericStreamStep
 This step is used to 'stream' the content of your DarwinCore extension to the JMS messaging system. You will use a 'DwcaExtensionReader', the previously defined mapper and the regular JMS writer.
