@@ -16,21 +16,20 @@ You will need to decide if you want to process the content of the extension. Gen
 ## Linking all the components
 Now we need to link all the previous component together. We will use Dependency Injection (DI) since it will allow us to reuse some components.
 
-Lets look at an example on the node configuration net.canadensys.harvester.config.ProcessingNodeConfig in the module 'canadensys-harvester-ui'.
-
-Add the dependency to your steps. Here is a example for the extension streaming step:
+Add the dependencies to your steps. Here is a example for the extension streaming step:
 ```java
 @Autowired
-@Qualifier("resourceContactWriter")
+@Qualifier("myExtensionWriter")
 public void setWriter(ItemWriterIF<T> writer){
 	this.writer = writer;
 }
 ```
+This tell Spring to look for a bean called myExtensionWriter in our configuration object.
+The configuration object for the node is the model 'canadensys-harvester-ui', `net.canadensys.harvester.config.ProcessingNodeConfig`:
 
 ```java
-//---STEP---
-@Bean(name="streamMyExtensionContentStep")
-public ProcessingStepIF streamMyExtensionContentStep(){
-	return new MyExtensionStreamStep();
+@Bean(name="myExtensionWriter")
+public ItemWriterIF<MyExtensionDataModel> myExtensionWriter(){
+	return new MyExtensionWriter();
 }
 ```
