@@ -10,4 +10,5 @@ Additional information:
 * [FAQ](https://github.com/Canadensys/canadensys-harvester/wiki/FAQ)
 
 Developers:
+* [Implement DwC extension](https://github.com/Canadensys/canadensys-harvester/wiki/ImplementExtension)
 * [Customization](https://github.com/Canadensys/canadensys-harvester/wiki/Customization)
