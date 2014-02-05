@@ -16,7 +16,7 @@ You will need to decide if you want to process the content of the extension. Gen
 ## Linking all the components
 Now we need to link all the previous component together. We will use Dependency Injection (DI) since it will allow us to reuse some components.
 
-Add the dependencies to your steps. Here is a example for the extension streaming step:
+Add the dependencies to your steps. The easiest way to achieve that is to overwrite the setters with an `@Autowired` annotation. Here is a example for the extension streaming step:
 ```java
 @Autowired
 @Qualifier("myExtensionWriter")
