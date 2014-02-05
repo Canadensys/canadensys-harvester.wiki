@@ -18,10 +18,19 @@ Now we need to link all the previous component together. We will use Dependency 
 
 Lets look at an example on the node configuration net.canadensys.harvester.config.ProcessingNodeConfig in the module 'canadensys-harvester-ui'.
 
+Add the dependency to your steps. Here is a example for the extension streaming step:
+```java
+@Autowired
+@Qualifier("resourceContactWriter")
+public void setWriter(ItemWriterIF<T> writer){
+	this.writer = writer;
+}
+```
+
 ```java
 //---STEP---
 @Bean(name="streamMyExtensionContentStep")
 public ProcessingStepIF streamMyExtensionContentStep(){
-	`return new MyExtensionStreamStep();
+	return new MyExtensionStreamStep();
 }
 ```
