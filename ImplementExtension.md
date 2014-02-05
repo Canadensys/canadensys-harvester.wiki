@@ -13,4 +13,15 @@ This step is used to 'stream' the content of your DarwinCore extension to the JM
 This step will be used to write the object to the database once received through the messaging system.
 You will need to decide if you want to process the content of the extension. GenericAsyncProcessingStep will allow you to add a ItemProcessorIF to transform one object (normally the raw object) into another one (normally the processed object). If no processing is required, you can simply extends GenericAsyncStep.
 
+## Linking all the components
+Now we need to link all the previous component together. We will use Dependency Injection (DI) since it will allow us to reuse some components.
 
+Lets look at an example on the node configuration net.canadensys.harvester.config.ProcessingNodeConfig in the module 'canadensys-harvester-ui'.
+
+```java
+//---STEP---
+@Bean(name="streamMyExtensionContentStep")
+public ProcessingStepIF streamMyExtensionContentStep(){
+	`return new MyExtensionStreamStep();
+}
+```
