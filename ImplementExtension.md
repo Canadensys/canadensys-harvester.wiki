@@ -30,6 +30,6 @@ The configuration object for the node is the model 'canadensys-harvester-ui', `n
 ```java
 @Bean(name="myExtensionWriter")
 public ItemWriterIF<MyExtensionDataModel> myExtensionWriter(){
-	return new MyExtensionWriter();
+	return new GenericHibernateWriter<MyExtensionDataModel>();
 }
 ```
