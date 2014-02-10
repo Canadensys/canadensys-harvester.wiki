@@ -11,7 +11,7 @@ This step is used to 'stream' the content of your DarwinCore extension to the JM
 
 ## GenericAsyncStep/GenericAsyncProcessingStep
 This step will be used to write the object to the database once received through the messaging system.
-You will need to decide if you want to process the content of the extension. GenericAsyncProcessingStep will allow you to add a ItemProcessorIF to transform one object (normally the raw object) into another one (normally the processed object). If no processing is required, you can simply extends GenericAsyncStep.
+You will need to decide if you want to process the content of the extension. GenericAsyncProcessingStep will allow you to add a ItemProcessorIF to transform one object (normally the raw object) into another one (normally the processed object). If no processing is required, you can simply extends GenericAsyncStep. To write the received data to your database, you can use the GenericHibernateWriter writer.
 
 ## Linking all the components
 Now we need to link all the previous component together. We will use Dependency Injection (DI) since it will allow us to reuse some components.
