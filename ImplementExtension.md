@@ -14,7 +14,7 @@ This step will be used to write the object to the database once received through
 You will need to decide if you want to process the content of the extension. GenericAsyncProcessingStep will allow you to add a ItemProcessorIF to transform one object (normally the raw object) into another one (normally the processed object). If no processing is required, you can simply extends GenericAsyncStep. To write the received data to your database, you can use the GenericHibernateWriter writer.
 
 ## Linking all the components
-Now we need to link all the previous component together. We will use Dependency Injection (DI) since it will allow us to reuse some components. To create you configuration object, see Custom Configurations(https://github.com/Canadensys/canadensys-harvester/wiki/CustomConfigurations).
+Now we need to link all the previous components together. We will use Dependency Injection (DI) since it will allow us to reuse some components. To create you configuration object, see [Custom Configurations](https://github.com/Canadensys/canadensys-harvester/wiki/CustomConfigurations).
 
 Add the dependencies to your steps. The easiest way to achieve that is to overwrite the setters with an `@Autowired` annotation. Here is a example for the extension streaming step:
 ```java
@@ -24,7 +24,7 @@ public void setWriter(ItemWriterIF<T> writer){
 	this.writer = writer;
 }
 ```
-This tell Spring to look for a bean called myExtensionWriter in our configuration object.
+This tells Spring to look for a bean called myExtensionWriter in our configuration object.
 
 Then, in your configuration object you can declare something like:
 ```java
