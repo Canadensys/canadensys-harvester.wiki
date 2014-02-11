@@ -37,7 +37,7 @@ Must implement `ItemWriterIF<T>`
 A writer writes an object into a data source.
 
 ##Node
-A node is a the name given to the component of the Harvester that is receiving and processing messages. Nodes can run on different computers over the same network.
+Node is the name given to the component of the Harvester that is receiving and processing messages. Nodes can run on different computers over the same network.
 
 ##Asynchronous component
 To allow the Harvester to run into a distributed environment, the JMS(Java Messaging Service) is used.
