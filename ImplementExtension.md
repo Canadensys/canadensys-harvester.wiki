@@ -13,6 +13,9 @@ This step is used to 'stream' the content of your DarwinCore extension to the JM
 This step will be used to write the object to the database once received through the messaging system.
 You will need to decide if you want to process the content of the extension. GenericAsyncProcessingStep will allow you to add a ItemProcessorIF to transform one object (normally the raw object) into another one (normally the processed object). If no processing is required, you can simply extends GenericAsyncStep. To write the received data to your database, you can use the GenericHibernateWriter writer.
 
+## Register your AsyncStep
+Once created, the asynchronous step must be register to the `JMSConsumer` who will received all the JMS messages. For now, the only way to achieve that is to add your step to the `ProcessingNodeMain` class using the `additionalMessageHandler` mechanism. Simplification of this process is planned.
+
 ## Linking all the components
 Now we need to link all the previous components together. We will use Dependency Injection (DI) since it will allow us to reuse some components. To create you configuration object, see [Custom Configurations](https://github.com/Canadensys/canadensys-harvester/wiki/CustomConfigurations).
 
