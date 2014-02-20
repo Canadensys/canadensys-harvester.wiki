@@ -24,7 +24,7 @@ Add the dependencies to your steps. The easiest way to achieve that is to overwr
 @Autowired
 @Qualifier("myExtensionWriter")
 public void setWriter(ItemWriterIF<T> writer){
-	this.writer = writer;
+	super.setWriter(writer);
 }
 ```
 This tells Spring to look for a bean called myExtensionWriter in our configuration object.
