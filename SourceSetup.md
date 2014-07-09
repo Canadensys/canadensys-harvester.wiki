@@ -7,6 +7,12 @@ git clone git@github.com:Canadensys/canadensys-data-access.git
 cd canadensys-data-access
 mvn install
 ```
+You may have to use a specific version:
+```bash
+git checkout tags/<tag_name>
+```
+where <tag_name> is the version number of the canadensys-data-access.
+
 narwhal-processor
 ```bash
 git clone git@github.com:Canadensys/narwhal-processor.git
