@@ -12,7 +12,7 @@ You may have to use a specific version:
 git checkout tags/<tag_name>
 mvn install
 ```
-where <tag_name> is the version number of the canadensys-data-access.
+where \<tag_name\> is the version number of the canadensys-data-access.
 
 **narwhal-processor**
 ```bash
