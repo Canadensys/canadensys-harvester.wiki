@@ -1,7 +1,7 @@
 ## Local dependencies
 The Canadensys Harvester relies on 2 components that are not yet available in a central repository. You would need to clone them and install them locally:
 
-canadensys-data-access
+**canadensys-data-access**
 ```bash
 git clone git@github.com:Canadensys/canadensys-data-access.git
 cd canadensys-data-access
@@ -10,10 +10,11 @@ mvn install
 You may have to use a specific version:
 ```bash
 git checkout tags/<tag_name>
+mvn install
 ```
 where <tag_name> is the version number of the canadensys-data-access.
 
-narwhal-processor
+**narwhal-processor**
 ```bash
 git clone git@github.com:Canadensys/narwhal-processor.git
 cd narwhal-processor
