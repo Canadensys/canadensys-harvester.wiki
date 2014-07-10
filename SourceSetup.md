@@ -2,6 +2,7 @@
 The Canadensys Harvester relies on 2 components that are not yet available in a central repository. You would need to clone them and install them locally:
 
 **canadensys-data-access**
+Latest version:
 ```bash
 git clone git@github.com:Canadensys/canadensys-data-access.git
 cd canadensys-data-access
@@ -28,9 +29,10 @@ Checkout the code:
 ```bash
 git clone git@github.com:Canadensys/canadensys-harvester.git
 ```
-The Canadensys Harvester is split into 2 modules:
+The Canadensys Harvester is split into 3 modules:
  * canadensys-harvester-lib
  * canadensys-harvester-ui
+ * canadensys-harvester-node
 
 Create an Eclipse project:
 ```bash
@@ -41,8 +43,10 @@ mvn eclipse:eclipse
 ```bash
 mvn clean package
 ```
-The resulting jar(s) will be inside the `canadensys-harvester-ui/target` folder.
-To run the application on another machine, you will need the jar file, the `lib` and the `config` folder.
+The resulting jar(s) will be:
+ * UI in `canadensys-harvester-ui/target` folder.
+ * Node in `canadensys-harvester-node/target` folder.
+To run the application on another machine, you will need the node jar file, the `lib` and the `config` folder.
 
 Alternatively, you might want to only build the canadensys-harvester-lib to include it in your project:
 ```bash
