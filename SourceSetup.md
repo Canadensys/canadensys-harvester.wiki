@@ -13,6 +13,7 @@ git checkout tags/<tag_name>
 mvn install
 ```
 where \<tag_name\> is the version number of the canadensys-data-access.
+_If you do not know which version to use, please refer to the `data-access.version` variable in the file `canadensys-harvester-lib/pom.xml`._
 
 **narwhal-processor**
 ```bash
