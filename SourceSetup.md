@@ -2,6 +2,7 @@
 The Canadensys Harvester relies on 2 components that are not yet available in a central repository. You would need to clone them and install them locally:
 
 **canadensys-data-access**
+
 Latest version:
 ```bash
 git clone git@github.com:Canadensys/canadensys-data-access.git
