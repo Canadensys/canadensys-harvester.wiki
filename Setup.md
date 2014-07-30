@@ -24,7 +24,7 @@ An example is available in the `src/main/resources` folder. The file must be nam
 An [ActiveMQ](http://activemq.apache.org/) broker is required to run the canadensys-harvester in a distributed setup. You also need to start ActiveMQ `activemq start`. If you need to access and manage the ActiveMQ queue, you can connect to it through a browser on the host machine at `http://localhost:8161/admin/queues.jsp`.
 
 ## Nodes
-You can start a canadensys-harvester node on any computer where Java (>1.6) is installed. The computer must have access to the ActiveMQ broker and the targeted database. You can start a node (previously [built](https://github.com/Canadensys/canadensys-harvester/wiki/SourceSetup#wiki-build-the-application)) with the following command: `java -jar canadensys-harvester-ui-0.2.jar -node -brokerip 127.0.0.1`. 
+You can start a canadensys-harvester node on any computer where Java (>1.6) is installed. The computer must have access to the ActiveMQ broker and the targeted database. You can start a node (previously [built](https://github.com/Canadensys/canadensys-harvester/wiki/SourceSetup#wiki-build-the-application)) with the following command: `java -jar canadensys-harvester-node-0.3.jar -brokerip 127.0.0.1`. 
 
-## User Interface
-The user interface is required to start jobs. You can start the UI (previously [built](https://github.com/Canadensys/canadensys-harvester/wiki/SourceSetup#wiki-build-the-application)) with the following command: `java -jar canadensys-harvester-ui-0.2.jar`
+## Manager UI
+The user interface is required to start jobs. You can start the UI (previously [built](https://github.com/Canadensys/canadensys-harvester/wiki/SourceSetup#wiki-build-the-application)) with the following command: `java -jar canadensys-harvester-ui-0.3.jar`
