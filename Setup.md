@@ -1,6 +1,6 @@
 This page assume you already read [SourceSetup](https://github.com/Canadensys/canadensys-harvester/wiki/SourceSetup) page.
 # Database Setup
-The Harvester uses a [Postgresql](http://www.postgresql.org/) 9 database with [PostGIS](http://postgis.net/) 2.0.
+The Harvester uses a [Postgresql](http://www.postgresql.org/) 9 database with [PostGIS](http://postgis.net/) 2.0. You also need to active the `hstore` extension. This is done by running `CREATE EXTENSION hstore;` into your database.
 
 Database scripts are available in the [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access/tree/master/src/main/resources/script/occurrence) project.
 
